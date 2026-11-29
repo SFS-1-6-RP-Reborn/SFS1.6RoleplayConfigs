@@ -50,7 +50,7 @@
         },
         {
             "event": "GeoSat 1, a relay satellite that aims to improve comms to lunar grade",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "Atmospheric tests and data gathering",
@@ -62,11 +62,11 @@
         },
         {
             "event": "Perseverance 1, first manned craft to orbit",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "Gnome 1, a impactor + orbiter that visted an asteroid called Roshan",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "CS-1, Comms in LEO and HEO",
@@ -78,7 +78,7 @@
         },
         {
             "event": "SolarComms 1, a satellite for interplanetary comms",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "Malina 8, A satellite mapping out Ceres' surface",
@@ -86,7 +86,7 @@
         },
         {
             "event": "Mercury 1, first craft to fly-by Mercury",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "Archer 2",
@@ -94,7 +94,7 @@
         },
         {
             "event": "Perseverance 2, first manned flyby of the moon",
-            "who": "USRA"
+            "who": "URSA"
         },
         {
             "event": "JSL Leap Star I | JSL's first manned craft",
@@ -107,6 +107,14 @@
         {
             "event": "Hermes 1, flyby of Mercury",
             "who": "Nuclide Technologies"
+        },
+        {
+            "event": "Perseverance 3, unmanned Moon landing",
+            "who": "URSA"
+        },
+        {
+            "event": "Perseverance 4, first manned Moon landing",
+            "who": "URSA"
         }
     ]
 }

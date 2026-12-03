@@ -95,6 +95,14 @@
             "money": "1,000.00",
             "status": "Active",
             "comms": "Normal"
+        },
+        {
+            "name": "Hélios Aerospace",
+            "owner": "Henrique al bin",
+            "type": "Privately owned",
+            "money": "1,000.00",
+            "status": "Active",
+            "comms": "Normal"
         }
     ]
 }
